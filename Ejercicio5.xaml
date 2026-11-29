@@ -11,15 +11,12 @@
                    VerticalAlignment="Center">
             <Button Content="Click Event"
                     Click="ClickEventButton_Click"
-                    Margin="5"
                     Padding="15,8" />
             <Button Content="Mouse Enter"
                     MouseEnter="MouseEnterButton_MouseEnter"
-                    Margin="5"
                     Padding="15,8" />
             <Button Content="Right Click Event"
                     MouseRightButtonDown="RightClickButton_MouseRightButtonDown"
-                    Margin="5"
                     Padding="15,8" />
         </WrapPanel>
     </Grid>

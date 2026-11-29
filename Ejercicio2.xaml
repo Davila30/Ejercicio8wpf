@@ -5,13 +5,11 @@
         Height="200"
         Width="600"
         WindowStartupLocation="CenterScreen">
-    <WrapPanel Orientation="Horizontal"
-               HorizontalAlignment="Center"
-               VerticalAlignment="Center">
-        <Button Content="Botón 1" Margin="5" Padding="15,8" />
-        <Button Content="Botón 2" Margin="5" Padding="15,8" />
-        <Button Content="Botón 3" Margin="5" Padding="15,8" />
-        <Button Content="Botón 4" Margin="5" Padding="15,8" />
-        <Button Content="Botón 5" Margin="5" Padding="15,8" />
+    <WrapPanel Orientation="Horizontal">
+        <Button Content="Botón 1" />
+        <Button Content="Botón 2" />
+        <Button Content="Botón 3" />
+        <Button Content="Botón 4" />
+        <Button Content="Botón 5" />
     </WrapPanel>
 </Window>
